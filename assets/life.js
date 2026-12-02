@@ -218,7 +218,7 @@ try {
     if (!target || reduced() || performance.now() - (self.liIntroAt || 0) > 1200) { root.classList.remove('li-intro-on'); return Promise.resolve(); }
     const veil = make('div', 'li-intro');
     veil.innerHTML = `<div class="li-intro-mark">${liSvg('', '<circle class="li-wave" cx="43.5" cy="25" r="3.9"/>')}</div>`
-      + '<p class="li-intro-cap"><span>CHUANGQI LEE</span><b></b><span>Li · 03</span></p>';
+      + '<p class="li-intro-cap"><span>DERRICK LEIGH</span><b></b><span>Li · 03</span></p>';
     const mark = veil.firstElementChild;
     root.classList.remove('li-intro-on'); // the veil is opaque itself; the cover sits above <body> and would hide it
     return new Promise(done => {
@@ -555,8 +555,8 @@ try {
   document.querySelectorAll('.directory-card').forEach(c => c.insertAdjacentHTML('beforeend', liSvg('li-ghost')));
 
   const foot = document.querySelector('.multi-footer');
-  if (foot && getComputedStyle(foot, '::after').content.includes('Chuangqi')) {
-    make('div', 'li-lockup', foot).innerHTML = liSvg('li-lockup-mark') + '<span>Chuangqi Lee</span>';
+  if (foot && getComputedStyle(foot, '::after').content.includes('Derrick')) {
+    make('div', 'li-lockup', foot).innerHTML = liSvg('li-lockup-mark') + '<span>Derrick Leigh</span>';
     foot.classList.add('has-li-lockup');
   }
 
